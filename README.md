@@ -14,7 +14,7 @@ Em paralelo, desenvolvo aplicativos mobile corporativos com Flutter e Dart para 
 
 **Mobile** Flutter · Dart
 
-**Backend & Banco** Node.js · Express · C# · ASP.NET Core · Firebase · Supabase · PostgreSQL · SQL Server · SQLite
+**Backend & Banco** Node.js · Express · C# · ASP.NET Core · Firebase · Supabase · PostgreSQL · SQL Server · SQLite · Oracle APEX · Oracle Database
 
 **Desktop & ERP** Delphi · Lazarus (Object Pascal)
 
@@ -31,6 +31,7 @@ Em paralelo, desenvolvo aplicativos mobile corporativos com Flutter e Dart para 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
 | [Ambition ERP](https://github.com/rafaellourenco10/erp_portifolio) | ERP comercial completo: vendas, compras, estoque, financeiro, comissões, fluxo de caixa, relatórios Excel/PDF e NF-e simulada (XML 4.00 e DANFE) | ASP.NET Core · React · TypeScript · PostgreSQL |
+| [ERP Apex](https://github.com/rafaellourenco10/erp_apex) | ERP para distribuidora: painel administrativo de clientes, produtos, pedidos, fornecedores e frota, com app móvel para o vendedor lançar pedidos em campo consumindo a API REST | Oracle APEX · ORDS · Oracle Database · Flutter |
 | **Gestão Maná** 🔒 | App de jornada de campo para vendas externas, com GPS em segundo plano, check-in por geolocalização e fila offline em SQLite | Flutter · Dart · C# · SQL Server |
 | [iNeed](https://github.com/rafaellourenco10/iNeed-App) | Marketplace mobile que conecta clientes a prestadores de serviços pontuais, com backend próprio e deploy em produção · [landing page](https://ineed-app.netlify.app/) | Flutter · Node.js · Firebase |
 | [EcoColeta](https://github.com/rafaellourenco10/ecocoleta_app) | App de zeladoria urbana para solicitação de coleta de descartes, migrado de PHP/MySQL para uma stack em nuvem · [landing page](https://ecocoleta-app.netlify.app/) | Flutter · Node.js · Firestore |
