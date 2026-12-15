@@ -1,10 +1,10 @@
 # Rafael Lourenço
 
-**Analista de TI | Infraestrutura | Desenvolvedor Full Stack**
+**Desenvolvedor Full Stack | Analista de TI | Infraestrutura**
 
-Atuo na equipe de Tecnologia da Informação da Maná Broker Distribuição (Nestlé), em Maringá/PR, garantindo o funcionamento contínuo da operação comercial e logística: suporte a sistemas ERP, manutenção preventiva e corretiva de hardware e gestão dos dispositivos móveis da equipe externa de vendas.
+Sou desenvolvedor full stack e crio aplicações web, mobile e ERPs de ponta a ponta, do banco de dados e da API à interface, com React, TypeScript, Node.js, ASP.NET Core e Flutter. Graduação em Análise e Desenvolvimento de Sistemas pela Uningá (concluída em 2026).
 
-Em paralelo, desenvolvo aplicativos mobile corporativos com Flutter e Dart para otimizar processos internos. Graduação em Análise e Desenvolvimento de Sistemas pela Uningá (concluída em 2026).
+Atuo na equipe de Tecnologia da Informação da Maná Broker Distribuição (Nestlé), em Maringá/PR, onde desenvolvo aplicativos mobile corporativos com Flutter e Dart para otimizar processos internos. Também garanto o funcionamento contínuo da operação comercial e logística: suporte a sistemas ERP, manutenção preventiva e corretiva de hardware e gestão dos dispositivos móveis da equipe externa de vendas.
 
 🌐 **Portfólio:** [lourencodev.com.br](https://lourencodev.com.br/)
 
