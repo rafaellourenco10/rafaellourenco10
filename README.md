@@ -4,7 +4,7 @@
 
 Atuo na equipe de Tecnologia da Informação da Maná Broker Distribuição (Nestlé), em Maringá/PR, garantindo o funcionamento contínuo da operação comercial e logística: suporte a sistemas ERP, manutenção preventiva e corretiva de hardware e gestão dos dispositivos móveis da equipe externa de vendas.
 
-Em paralelo, desenvolvo aplicativos mobile corporativos com Flutter e Dart para otimizar processos internos. Cursando Análise e Desenvolvimento de Sistemas na Uningá (conclusão em 2026).
+Em paralelo, desenvolvo aplicativos mobile corporativos com Flutter e Dart para otimizar processos internos. Graduação em Análise e Desenvolvimento de Sistemas pela Uningá (concluída em 2026).
 
 🌐 **Portfólio:** [lourencodev.com.br](https://lourencodev.com.br/)
 
