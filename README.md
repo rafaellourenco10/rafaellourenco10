@@ -1,6 +1,6 @@
 # Rafael Lourenço
 
-**Analista de TI | Infraestrutura | Desenvolvedor Mobile Multiplataforma**
+**Analista de TI | Infraestrutura | Desenvolvedor Full Stack**
 
 Atuo na equipe de Tecnologia da Informação da Maná Broker Distribuição (Nestlé), em Maringá/PR, garantindo o funcionamento contínuo da operação comercial e logística: suporte a sistemas ERP, manutenção preventiva e corretiva de hardware e gestão dos dispositivos móveis da equipe externa de vendas.
 
